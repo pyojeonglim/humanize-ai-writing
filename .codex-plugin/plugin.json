@@ -1,0 +1,27 @@
+{
+  "name": "humanize-ai-writing",
+  "version": "1.0.0",
+  "description": "Strip AI slop and Korean translationese from drafts without changing facts. 6 tone presets, 63-rule linter.",
+  "author": {
+    "name": "pyojeonglim",
+    "url": "https://github.com/pyojeonglim"
+  },
+  "homepage": "https://github.com/pyojeonglim/humanize-ai-writing",
+  "repository": "https://github.com/pyojeonglim/humanize-ai-writing",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "korean", "ai-writing", "prose", "style"],
+  "skills": "./",
+  "interface": {
+    "displayName": "Humanize AI Writing",
+    "shortDescription": "Make AI-written Korean and English sound human",
+    "longDescription": "humanize-ai-writing rewrites Korean and English drafts so they read like a person wrote them, without changing facts. It removes Korean translationese and GPT/Claude clichés, English AI slop (delve, tapestry, game-changer, not-just-X-but-Y, em-dash stacks), bullet dumps and chatbot filler, with 6 purpose-built tone presets and a zero-dependency scoring linter.",
+    "category": "Productivity",
+    "developerName": "pyojeonglim",
+    "websiteUrl": "https://github.com/pyojeonglim/humanize-ai-writing",
+    "defaultPrompt": [
+      "Use $humanize-ai-writing to rewrite this draft so it reads like a person wrote it, keeping every fact.",
+      "한국어 AI 티 없애줘. 사실은 그대로 두고 문체만 다듬어.",
+      "Lint this for AI-writing tells and show me the before/after score."
+    ]
+  }
+}

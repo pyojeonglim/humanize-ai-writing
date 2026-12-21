@@ -1,0 +1,245 @@
+ai_slop_lint v1.0.0 · 13 file(s)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/01-x-post-ko.after.md
+  lang ko    · 190 chars · 5 sentences · 0 dash(es) · 0 emoji · 0% bullets
+  AI-Slop Index: 0/100  [PASS]  ░░░░░░░░░░░░░░░░░░░░
+  no AI-writing patterns found — looks human.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/01-x-post-ko.before.md
+  lang ko    · 309 chars · 12 sentences · 0 dash(es) · 5 emoji · 0% bullets
+  AI-Slop Index: 64/100  [HIGH]  █████████████░░░░░░░
+
+  Line   Rule   Wt    Match                                           Fix
+  --------------------------------------------------------------------------------------------------
+  1      K06    +4    "혁신적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  1      K18    +3    "여러분"                                        독자를 부르지 말고 바로 말한다.
+  1      S02    +2    "🚀"                                            Keep at most one emoji, or none; let words carry th…
+  1      S05    +3    "🚀 오"                                         Drop the emoji prefix from headings.
+  3      K07    +1    "다양한"                                        '다양한 X'는 목록이 있으면 목록으로, 없으면 삭제.
+  3      K08    +5    "주목받고 있습니다"                             왜 중요한지 한 문장으로 바로 말한다.
+  3      K20    +5    "단순한 글쓰기 보조를 넘어"                     부정 절반을 지우고 실제 주장만 남긴다.
+  5      K04    +6    "중요한 역할을 합니다"                          무엇이 어떻게 중요해지는지 구체적 행동·결과로 쓰거…
+  5      K05    +4    "뿐만 아니라"                                   둘 중 중요한 쪽 하나만 남기거나 'A이고 B입니다'로 …
+  5      K05    +4    "뿐만 아니라 한국어와 영어를 동시에 지원하기…   둘 중 중요한 쪽 하나만 남기거나 'A이고 B입니다'로 …
+  5      K06    +4    "체계적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  5      K06    +4    "효율적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  5      K15    +2    "함으로써"                                      '~을 통해'→'~해서·~로', '~함으로써'→'~하면'.
+  7      S02    +2    "✅"                                            Keep at most one emoji, or none; let words carry th…
+  8      S02    +2    "✅"                                            Keep at most one emoji, or none; let words carry th…
+  11     K07    +1    "다양한"                                        '다양한 X'는 목록이 있으면 목록으로, 없으면 삭제.
+  11     K26    +4    "많은 관심과 기대 부탁드립니다"                 기대를 말하지 말고, 콘텐츠라면 사실·일정·링크로 끝…
+  11     K37    +4    "앞으로도 다양한 인사이트를 지속적으로 전달"    다음 글 예고를 지우거나 실제 다음 글 제목으로.
+  … +3 more hit(s) (use --format json for all)
+
+  Rule totals: K06 +12 (4x), S02 +10 (5x), K05 +8 (2x), K04 +6 (1x), K08 +5 (1x), K20 +5 (1x)
+  → Rewrite before publishing. Run the SKILL.md rewrite pass, then re-lint.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/02-blog-newsletter-ko.after.md
+  lang ko    · 417 chars · 15 sentences · 0 dash(es) · 0 emoji · 30% bullets
+  AI-Slop Index: 0/100  [PASS]  ░░░░░░░░░░░░░░░░░░░░
+  no AI-writing patterns found — looks human.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/02-blog-newsletter-ko.before.md
+  lang ko    · 693 chars · 22 sentences · 0 dash(es) · 0 emoji · 0% bullets
+  AI-Slop Index: 65/100  [HIGH]  █████████████░░░░░░░
+
+  Line   Rule   Wt    Match                                           Fix
+  --------------------------------------------------------------------------------------------------
+  3      K01    +8    "알아보도록 하겠습니다"                         인사·예고를 지우고 첫 문장에 핵심 사실이나 숫자부터.
+  3      K03    +2    "에 대해"                                       'X에 대해 알아보다'→'X를 알아보다', 'X에 대한 이해'…
+  3      K18    +3    "여러분"                                        독자를 부르지 말고 바로 말한다.
+  5      K20    +5    "단순한 도구 활용의 문제를 넘어"                부정 절반을 지우고 실제 주장만 남긴다.
+  5      K27    +2    "매우"                                          부사를 빼도 문장이 서야 한다.
+  9      K02    +7    "결론적으로"                                    요약 문단을 통째로 지우거나, 마지막 문장을 다음 행…
+  9      K04    +6    "중요한 역할을 합니다"                          무엇이 어떻게 중요해지는지 구체적 행동·결과로 쓰거…
+  9      K06    +4    "체계적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  9      K06    +4    "효율적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  9      K14    +3    ". 첫째,"                                       번호가 꼭 필요할 때만, 아니면 문단으로 이어 쓴다.
+  9      K14    +3    ". 둘째,"                                       번호가 꼭 필요할 때만, 아니면 문단으로 이어 쓴다.
+  9      K14    +3    ". 셋째,"                                       번호가 꼭 필요할 때만, 아니면 문단으로 이어 쓴다.
+  11     K06    +4    "체계적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  17     K02    +7    "마무리하며"                                    요약 문단을 통째로 지우거나, 마지막 문장을 다음 행…
+  19     K02    +7    "결론적으로"                                    요약 문단을 통째로 지우거나, 마지막 문장을 다음 행…
+  19     K37    +4    "앞으로도 유익한 정보를 지속적으로 전달"        다음 글 예고를 지우거나 실제 다음 글 제목으로.
+  … +1 more hit(s) (use --format json for all)
+
+  Rule totals: K02 +14 (3x), K06 +12 (4x), K14 +9 (3x), K01 +8 (1x), K04 +6 (1x), K20 +5 (1x)
+  → Rewrite before publishing. Run the SKILL.md rewrite pass, then re-lint.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/03-business-email-ko.after.md
+  lang ko    · 235 chars · 14 sentences · 0 dash(es) · 0 emoji · 22% bullets
+  AI-Slop Index: 0/100  [PASS]  ░░░░░░░░░░░░░░░░░░░░
+  no AI-writing patterns found — looks human.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/03-business-email-ko.before.md
+  lang ko    · 475 chars · 15 sentences · 0 dash(es) · 0 emoji · 0% bullets
+  AI-Slop Index: 61/100  [HIGH]  ████████████░░░░░░░░
+
+  Line   Rule   Wt    Match                                           Fix
+  --------------------------------------------------------------------------------------------------
+  3      K01    +8    "에 대해 자세히 말씀드리고자 합니다"            인사·예고를 지우고 첫 문장에 핵심 사실이나 숫자부터.
+  3      K03    +2    "에 대해"                                       'X에 대해 알아보다'→'X를 알아보다', 'X에 대한 이해'…
+  5      K04    +6    "중요한 역할을 하며"                            무엇이 어떻게 중요해지는지 구체적 행동·결과로 쓰거…
+  5      K06    +4    "효율적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  5      K06    +4    "원활한"                                        형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  5      K06    +4    "혁신적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  5      K12    +4    "이라고 할 수 있습니다"                         확신하면 '~입니다', 아니면 누가 봤는지 밝힌다.
+  5      K20    +5    "단순한 일정 변경을 넘어"                       부정 절반을 지우고 실제 주장만 남긴다.
+  7      K25    +4    "시사점을 제공"                                 그래서 다음에 무엇을 할지 한 줄로.
+  7      K26    +4    "많은 관심과 기대 부탁드립니다"                 기대를 말하지 말고, 콘텐츠라면 사실·일정·링크로 끝…
+  7      K33    +1    ". 또한,"                                       접속사를 지우고 문장을 붙이거나 '그리고'로 바꾼다.
+  7      K36    +2    "와 관련하여"                                   '~에 대한' 대신 '~ 문제·~ 얘기·~가'로.
+  9      K02    +7    "종합적으로 볼 때"                              요약 문단을 통째로 지우거나, 마지막 문장을 다음 행…
+  9      K12    +4    "이라고 할 수 있습니다"                         확신하면 '~입니다', 아니면 누가 봤는지 밝힌다.
+  9      K27    +2    "매우"                                          부사를 빼도 문장이 서야 한다.
+
+  Rule totals: K06 +12 (3x), K01 +8 (1x), K12 +8 (2x), K02 +7 (1x), K04 +6 (1x), K20 +5 (1x)
+  → Rewrite before publishing. Run the SKILL.md rewrite pass, then re-lint.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/04-linkedin-product-en.after.md
+  lang en    · 595 chars · 12 sentences · 0 dash(es) · 0 emoji · 33% bullets
+  AI-Slop Index: 0/100  [PASS]  ░░░░░░░░░░░░░░░░░░░░
+  no AI-writing patterns found — looks human.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/04-linkedin-product-en.before.md
+  lang en    · 735 chars · 14 sentences · 2 dash(es) · 4 emoji · 33% bullets
+  AI-Slop Index: 84/100  [HIGH]  █████████████████░░░
+
+  Line   Rule   Wt    Match                                           Fix
+  --------------------------------------------------------------------------------------------------
+  1      E03    +4    "game-changer"                                  Say what changed and by how much.
+  1      E16    +4    "thrilled to announce"                          State what shipped, then let it stand.
+  1      S01    +3    "—"                                             Replace dashes with commas, colons or parentheses; …
+  1      S02    +2    "🚀"                                            Keep at most one emoji, or none; let words carry th…
+  3      E02    +3    "tapestry"                                      Replace with a concrete noun or drop the adjective.
+  3      E04    +6    "In today's fast-paced world"                   Delete the scene-setting clause and open with the p…
+  5      E03    +4    "transformative"                                Say what changed and by how much.
+  5      E18    +4    "Here's what"                                   Say the thing instead of announcing it.
+  5      E19    +2    "truly"                                         Cut the intensifier; keep the verb.
+  6      E02    +3    "Seamless"                                      Replace with a concrete noun or drop the adjective.
+  6      S02    +2    "✅"                                            Keep at most one emoji, or none; let words carry th…
+  7      E02    +3    "meticulous"                                    Replace with a concrete noun or drop the adjective.
+  7      S02    +2    "✅"                                            Keep at most one emoji, or none; let words carry th…
+  8      E03    +4    "cutting-edge"                                  Say what changed and by how much.
+  10     E01    +3    "elevates"                                      Use the plain verb: 'look at', 'use', 'start', 'hel…
+  10     E05    +6    "more than just"                                Drop the negative half; keep the claim.
+  10     E09    +5    "Let's dive"                                    Start with the content.
+  10     E15    +4    "Whether you're a marketer or a founder"        Pick the reader you are actually talking to.
+  10     S01    +3    "—"                                             Replace dashes with commas, colons or parentheses; …
+  12     E06    +4    "It's important to note"                        Cut the throat-clearing and state the fact.
+  12     E07    +5    "the future of writing is bright"               End on the fact, not the moral.
+  12     E17    +3    "a deep dive"                                   Title it with the specific thing it covers.
+  … +5 more hit(s) (use --format json for all)
+
+  Rule totals: E02 +12 (6x), E03 +12 (4x), S02 +8 (4x), E04 +6 (1x), E05 +6 (1x), S01 +6 (2x)
+  → Rewrite before publishing. Run the SKILL.md rewrite pass, then re-lint.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/05-instagram-community-ko.after.md
+  lang ko    · 141 chars · 7 sentences · 0 dash(es) · 1 emoji · 0% bullets
+  AI-Slop Index: 2/100  [PASS]  ░░░░░░░░░░░░░░░░░░░░
+
+  Line   Rule   Wt    Match                                           Fix
+  --------------------------------------------------------------------------------------------------
+  1      S02    +2    "🎄"                                            Keep at most one emoji, or none; let words carry th…
+
+  Rule totals: S02 +2 (1x)
+  → PASS: reads human.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/05-instagram-community-ko.before.md
+  lang ko    · 319 chars · 21 sentences · 0 dash(es) · 9 emoji · 0% bullets
+  AI-Slop Index: 66/100  [HIGH]  █████████████░░░░░░░
+
+  Line   Rule   Wt    Match                                           Fix
+  --------------------------------------------------------------------------------------------------
+  1      S02    +2    "✨"                                            Keep at most one emoji, or none; let words carry th…
+  1      S02    +2    "✨"                                            Keep at most one emoji, or none; let words carry th…
+  1      S05    +3    "✨ 성"                                         Drop the emoji prefix from headings.
+  3      K18    +3    "여러분"                                        독자를 부르지 말고 바로 말한다.
+  3      K18    +3    "여러분"                                        독자를 부르지 말고 바로 말한다.
+  3      S02    +2    "🎉"                                            Keep at most one emoji, or none; let words carry th…
+  5      K06    +4    "체계적으로"                                    형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  5      K12    +4    "이라고 할 수 있습니다"                         확신하면 '~입니다', 아니면 누가 봤는지 밝힌다.
+  5      K20    +5    "단순한 팝업을 넘어"                            부정 절반을 지우고 실제 주장만 남긴다.
+  11     K17    +4    "어떨까요"                                      권유를 지우거나 한 동작만 명령형 대신 평서문으로.
+  11     K18    +3    "여러분"                                        독자를 부르지 말고 바로 말한다.
+  11     K19    +4    "지금 바로 확인"                                링크·마감일·조건 같은 사실만 남긴다.
+  11     K19    +4    "놓치지 마세요"                                 링크·마감일·조건 같은 사실만 남긴다.
+  13     K17    +4    "하시기 바랍니다"                               권유를 지우거나 한 동작만 명령형 대신 평서문으로.
+  13     K27    +2    "매우"                                          부사를 빼도 문장이 서야 한다.
+  15     K06    +4    "지속적으로"                                    형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  15     K07    +1    "다양한"                                        '다양한 X'는 목록이 있으면 목록으로, 없으면 삭제.
+  15     K26    +4    "많은 관심과 기대 부탁드립니다"                 기대를 말하지 말고, 콘텐츠라면 사실·일정·링크로 끝…
+  15     K37    +4    "앞으로도 다양한 성수 팝업 소식을 지속적으로 …  다음 글 예고를 지우거나 실제 다음 글 제목으로.
+  … +6 more hit(s) (use --format json for all)
+
+  Rule totals: S02 +10 (9x), K18 +9 (3x), K06 +8 (2x), K17 +8 (2x), K19 +8 (2x), K20 +5 (1x)
+  → Rewrite before publishing. Run the SKILL.md rewrite pass, then re-lint.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/06-report-proposal-ko.after.md
+  lang ko    · 282 chars · 12 sentences · 0 dash(es) · 0 emoji · 0% bullets
+  AI-Slop Index: 0/100  [PASS]  ░░░░░░░░░░░░░░░░░░░░
+  no AI-writing patterns found — looks human.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/06-report-proposal-ko.before.md
+  lang ko    · 637 chars · 28 sentences · 0 dash(es) · 0 emoji · 18% bullets
+  AI-Slop Index: 67/100  [HIGH]  █████████████░░░░░░░
+
+  Line   Rule   Wt    Match                                           Fix
+  --------------------------------------------------------------------------------------------------
+  4      K03    +2    "에 대해"                                       'X에 대해 알아보다'→'X를 알아보다', 'X에 대한 이해'…
+  4      K04    +6    "중요한 역할을 합니다"                          무엇이 어떻게 중요해지는지 구체적 행동·결과로 쓰거…
+  4      K07    +1    "다양한"                                        '다양한 X'는 목록이 있으면 목록으로, 없으면 삭제.
+  4      K20    +5    "단순한 교육 이수의 문제를 넘어"                부정 절반을 지우고 실제 주장만 남긴다.
+  4      K27    +2    "매우"                                          부사를 빼도 문장이 서야 한다.
+  6      K14    +3    "첫째,"                                         번호가 꼭 필요할 때만, 아니면 문단으로 이어 쓴다.
+  7      K06    +4    "체계적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  7      K14    +3    ". 둘째,"                                       번호가 꼭 필요할 때만, 아니면 문단으로 이어 쓴다.
+  7      K15    +2    "함으로써"                                      '~을 통해'→'~해서·~로', '~함으로써'→'~하면'.
+  8      K06    +4    "효율적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  8      K14    +3    ". 셋째,"                                       번호가 꼭 필요할 때만, 아니면 문단으로 이어 쓴다.
+  9      K06    +4    "지속적인"                                      형용사를 빼고 무엇이/얼마나 좋아지는지 팩트로.
+  12     K15    +2    "을 통해"                                       '~을 통해'→'~해서·~로', '~함으로써'→'~하면'.
+  17     K02    +7    "종합적으로 볼 때"                              요약 문단을 통째로 지우거나, 마지막 문장을 다음 행…
+  17     K16    +4    "큰 도움이 될 것입니다"                         독자가 실제로 뭘 하게 되는지 쓴다.
+  20     K25    +4    "시사점을 제공"                                 그래서 다음에 무엇을 할지 한 줄로.
+  23     K02    +7    "결론적으로"                                    요약 문단을 통째로 지우거나, 마지막 문장을 다음 행…
+  23     K12    +4    "라고 할 수 있습니다"                           확신하면 '~입니다', 아니면 누가 봤는지 밝힌다.
+  … +1 more hit(s) (use --format json for all)
+
+  Rule totals: K02 +14 (2x), K06 +12 (4x), K14 +9 (3x), K04 +6 (1x), K20 +5 (1x), K12 +4 (1x)
+  → Rewrite before publishing. Run the SKILL.md rewrite pass, then re-lint.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ examples/README.md
+  lang mixed · 1273 chars · 23 sentences · 1 dash(es) · 1 emoji · 0% bullets
+  AI-Slop Index: 49/100  [WARN]  ██████████░░░░░░░░░░
+
+  Line   Rule   Wt    Match                                           Fix
+  --------------------------------------------------------------------------------------------------
+  1      S01    +3    "—"                                             Replace dashes with commas, colons or parentheses; …
+  8      S02    +2    "🚀"                                            Keep at most one emoji, or none; let words carry th…
+  9      K01    +8    "오늘은 ~ 알아보겠습니다"                       인사·예고를 지우고 첫 문장에 핵심 사실이나 숫자부터.
+  9      K02    +7    "결론적으로"                                    요약 문단을 통째로 지우거나, 마지막 문장을 다음 행…
+  11     E02    +3    "tapestry"                                      Replace with a concrete noun or drop the adjective.
+  11     E03    +4    "game-changer"                                  Say what changed and by how much.
+  11     E04    +6    "In today's fast-paced world"                   Delete the scene-setting clause and open with the p…
+  11     E09    +5    "Let's dive"                                    Start with the content.
+  11     E16    +4    "thrilled to announce"                          State what shipped, then let it stand.
+  12     K18    +3    "여러분"                                        독자를 부르지 말고 바로 말한다.
+  12     K19    +4    "지금 바로 확인"                                링크·마감일·조건 같은 사실만 남긴다.
+
+  Rule totals: K01 +8 (1x), K02 +7 (1x), E04 +6 (1x), E09 +5 (1x), E03 +4 (1x), E16 +4 (1x)
+  → Rewrite before publishing. Run the SKILL.md rewrite pass, then re-lint.
+

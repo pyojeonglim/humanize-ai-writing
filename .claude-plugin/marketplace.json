@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanize-ai-writing",
+  "owner": {
+    "name": "pyojeonglim",
+    "url": "https://github.com/pyojeonglim"
+  },
+  "description": "Install humanize-ai-writing as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "humanize-ai-writing",
+      "source": "./",
+      "description": "Strip AI slop and Korean translationese from drafts without changing facts. 6 tone presets, 63-rule linter.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "humanize", "korean", "ai-writing", "prose", "style"]
+    }
+  ]
+}

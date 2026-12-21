@@ -1,0 +1,14 @@
+{
+  "name": "humanize-ai-writing",
+  "description": "Strip AI slop and Korean translationese from drafts without changing facts. 6 tone presets, 63-rule linter.",
+  "version": "1.0.0",
+  "author": {
+    "name": "pyojeonglim",
+    "url": "https://github.com/pyojeonglim"
+  },
+  "homepage": "https://github.com/pyojeonglim/humanize-ai-writing",
+  "repository": "https://github.com/pyojeonglim/humanize-ai-writing",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "korean", "ai-writing", "prose", "style"],
+  "skills": ["./"]
+}
